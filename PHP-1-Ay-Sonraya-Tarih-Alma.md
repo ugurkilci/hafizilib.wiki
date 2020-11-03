@@ -1,0 +1,3 @@
+Daha çok saas modelli abonelik sistemli sitelerde çok kullanılıyor. Aboneliği başlattıktan 1 ay sonrasına tarih oluşturup veritabanına kaydet. Dosyada bugün ile o tarihi kıyasla. İkisi birbirine eşit olduğunda abonelik yenileyin yazan ekranı göster. Hepsi bu kadar. :)
+
+Kodlar: [https://github.com/ugurkilci/hafizilib/blob/master/1-ay-sonra-tarih-date.php](https://github.com/ugurkilci/hafizilib/blob/master/1-ay-sonra-tarih-date.php)
