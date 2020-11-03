@@ -1,0 +1,1 @@
+# [**Destek Ol!<br/>Patreon Ol!**](https://www.patreon.com/ugur)
